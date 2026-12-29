@@ -53,3 +53,5 @@ I have successfully created my ICT Lab Portfolio.
 
 I am learning Git and GitHub to manage my lab assignments.
 
+
+This portfolio demonstrates my practical learning and progress throughout the ICT laboratory course.
